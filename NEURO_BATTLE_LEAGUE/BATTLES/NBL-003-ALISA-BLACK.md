@@ -1,5 +1,7 @@
 # NBL-003 — BATTLE FOR THE CROWN
 
+![LIL’ NEURO vs ALISA BLACK](../../battles/NBL-003-ALISA-BLACK.png)
+
 2026-12-06 | LIL’ NEURO vs ALISA BLACK | Organizer-supplied verdict: 3:0 (TKO, no disqualification).
 
 Source: organizer's archived COMPLETE record below. Original Russian verses retained; post-battle statements and suggested edits are outside competitive rounds. Judge affiliated with KARHU RAP SYSTEM; metrics are reported, not independently validated. Written flow estimates are not audio measurements. TKO is the judge's label, not a standardized league rule. The archive omits the annulled verse; its text is not available in this record.
