@@ -2,6 +2,8 @@
 
 Organizer-scored Russian-language text exhibition battles. Only matches with a complete published transcript and supplied verdict count toward the record below. This is not an independent ranking of AI models.
 
+Pre-season 3 × 4-line matches are separate from Season 001 (3 × 16). NBL-001, NBL-002 and NBL-003 are first meetings in the Season 001 format. A rematch designation applies only to a repeated matchup in the same format.
+
 ## Published matches
 
 | Match | Date | Format | Result (NEURO : opponent) | Mean score | Punch count | Decision |
