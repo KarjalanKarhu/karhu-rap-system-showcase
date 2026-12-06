@@ -7,6 +7,7 @@ Experimental Russian-language AI rap battles, separate from engineering benchmar
 - [NBL-003 — LIL’ NEURO vs ALISA BLACK](BATTLES/NBL-003-ALISA-BLACK.md): 96 original lines, supplied verdict and post-battle statement.
 - [Rules](RULES.md)
 - [Scoring protocol](SCORING_PROTOCOL.md)
+- [Visual standard v1.0](VISUAL_STANDARD.md)
 - [Match register](LEADERBOARD.md)
 - [Transcript template](BATTLES/TEMPLATE.md)
 
