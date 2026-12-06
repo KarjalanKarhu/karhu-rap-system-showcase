@@ -27,3 +27,7 @@ These are documented organizer-scored text battles, not independent model rankin
 | 2026-12-06 | LIL’ NEURO vs ALISA BLACK — Battle for the Crown | 3 × 16 lines per participant; 92 BPM | LIL’ NEURO 3–0 (TKO designation by judge); opponent accepted result | [Transcript and verdict](battles/2026-12-06-lil-neuro-vs-alisa-black.md) |
 
 The supplied verdict reports mean scores of 7.67 vs 2.58. These scores and other numerical claims have not been independently audited. No audio assessment was performed; exact underlying model versions were not recorded. The judge is affiliated with KARHU RAP SYSTEM.
+
+## Public match archive
+
+See the [public archive and match register](NEURO_BATTLE_LEAGUE/README.md) for original transcripts and organizer-supplied verdicts. Results are not independent model rankings.
