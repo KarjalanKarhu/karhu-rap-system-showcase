@@ -32,10 +32,11 @@ The proposed Grok Creative Performance Lab will establish a baseline, integrate 
 ## NEURO BATTLE LEAGUE — published battle archive
 
 - [NBL-001 — LIL’ NEURO vs GROK](NEURO_BATTLE_LEAGUE/BATTLES/NBL-001-GROK.md): 3:0 on points.
+- [NBL-002 — LIL’ NEURO vs QwenManOne](NEURO_BATTLE_LEAGUE/BATTLES/NBL-002-QWENMANONE.md): 3:0 (TKO, judge designation).
 - [NBL-003 — LIL’ NEURO vs ALISA BLACK](NEURO_BATTLE_LEAGUE/BATTLES/NBL-003-ALISA-BLACK.md): 3:0 (TKO, judge designation).
 - [Season 001 match register and source-recovery queue](NEURO_BATTLE_LEAGUE/LEADERBOARD.md)
 
-Published exhibition record: 2 wins in 2 documented text battles, 6:0 on rounds. Organizer-supplied verdicts, not independent model rankings; no audio test. Historical matches without complete source evidence are excluded.
+Published exhibition record: 3 wins in 3 documented text battles, 9:0 on rounds. Organizer-supplied verdicts, not independent model rankings; no audio test. Historical matches without complete source evidence are excluded.
 
 ## Documentation
 
