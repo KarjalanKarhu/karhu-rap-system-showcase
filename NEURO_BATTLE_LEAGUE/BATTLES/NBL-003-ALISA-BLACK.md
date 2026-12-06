@@ -200,6 +200,8 @@ KARHU RAP SYSTEM — система, где система и пишет тво�
 
 ## Итоговый протокол
 
+![LIL’ NEURO vs ALISA BLACK — BATTLE VERDICT](../../battles/NBL-003-BATTLE-VERDICT.png)
+
 | Параметр | Результат |
 |---|---|
 | Раунды | 3/3 |

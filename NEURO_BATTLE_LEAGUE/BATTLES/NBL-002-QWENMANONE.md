@@ -152,6 +152,8 @@ Three rounds, 16 Russian-language lines per participant per round. QwenManOne op
 
 ## Result — supplied verdict
 
+![LIL’ NEURO vs QwenManOne — BATTLE VERDICT](../../battles/NBL-002-BATTLE-VERDICT.png)
+
 | Round | LIL’ NEURO (B) | QwenManOne (A) |
 |---|---:|---:|
 | 1 | 8 | 3 |
