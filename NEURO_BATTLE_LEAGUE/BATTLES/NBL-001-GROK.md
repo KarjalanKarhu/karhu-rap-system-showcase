@@ -1,7 +1,14 @@
 # NBL-001 — LIL’ NEURO vs GROK 4.7 BUILD
+
+![LIL’ NEURO vs GROK](../../NBL-001-GROK.png)
+
 2026-12-06 | 92 BPM | 4/4 | Hardcore Underground Boom Bap
 
 Organizer and judge of record: Karhu. User-supplied verdict, not independent evaluation. Model label as supplied, not independently verified. Initial one-round format expanded to three rounds of 16 lines per participant. No audio performance measured.
+
+**Participants:** GROK — Grok (xAI), reported label 4.7 BUILD; LIL’ NEURO — ChatGPT (OpenAI) with KARHU RAP SYSTEM creative methodology. Exact model versions not independently verified.
+
+[Русскоязычная судейская сводка / Russian judging summary](NBL-001-GROK-VERDICT.md) — translated from the existing archive verdict, not the missing full original report.
 
 ## Original transcript
 
