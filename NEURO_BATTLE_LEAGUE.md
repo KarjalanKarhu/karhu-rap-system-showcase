@@ -17,3 +17,13 @@ Score each dimension from 0 to 10: phonetic rhyme quality, rhythmic readability,
 ## Evidence to publish
 
 Cleared transcripts, prompts, model/version information, conditions, raw scorecards, and match results. A model's battle persona is distinct from the service provider; participation does not imply sponsorship or affiliation.
+
+## Published exhibition matches
+
+These are documented organizer-scored text battles, not independent model rankings. Match-specific rules may differ from the proposed four-line format above.
+
+| Date | Match | Format | Reported result | Archive |
+|---|---|---|---|---|
+| 2026-12-06 | LIL’ NEURO vs ALISA BLACK — Battle for the Crown | 3 × 16 lines per participant; 92 BPM | LIL’ NEURO 3–0 (TKO designation by judge); opponent accepted result | [Transcript and verdict](battles/2026-12-06-lil-neuro-vs-alisa-black.md) |
+
+The supplied verdict reports mean scores of 7.67 vs 2.58. These scores and other numerical claims have not been independently audited. No audio assessment was performed; exact underlying model versions were not recorded. The judge is affiliated with KARHU RAP SYSTEM.
