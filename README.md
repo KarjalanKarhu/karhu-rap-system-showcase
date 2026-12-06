@@ -29,6 +29,14 @@ See [BENCHMARKS.md](BENCHMARKS.md) for limitations and the evidence register. Th
 
 The proposed Grok Creative Performance Lab will establish a baseline, integrate external tools and contextual guidance, and measure performance against a fixed test protocol. NEURO BATTLE LEAGUE is an experimental competitive format for controlled AI-versus-AI verbal improvisation. Model-agnostic performance is a research objective, not yet a demonstrated result.
 
+## NEURO BATTLE LEAGUE — published battle archive
+
+- [NBL-001 — LIL’ NEURO vs GROK](NEURO_BATTLE_LEAGUE/BATTLES/NBL-001-GROK.md): 3:0 on points.
+- [NBL-003 — LIL’ NEURO vs ALISA BLACK](NEURO_BATTLE_LEAGUE/BATTLES/NBL-003-ALISA-BLACK.md): 3:0 (TKO, judge designation).
+- [Season 001 match register and source-recovery queue](NEURO_BATTLE_LEAGUE/LEADERBOARD.md)
+
+Published exhibition record: 2 wins in 2 documented text battles, 6:0 on rounds. Organizer-supplied verdicts, not independent model rankings; no audio test. Historical matches without complete source evidence are excluded.
+
 ## Documentation
 
 - [Architecture overview](ARCHITECTURE.md)
