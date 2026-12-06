@@ -24,9 +24,10 @@ These are documented organizer-scored text battles, not independent model rankin
 
 | Date | Match | Format | Reported result | Archive |
 |---|---|---|---|---|
+| 2026-12-06 | LIL’ NEURO vs QwenManOne — Rematch | 3 × 16 lines per participant; 92 BPM | LIL’ NEURO 3–0 (TKO designation by judge; all rounds completed) | [Transcript and verdict](NEURO_BATTLE_LEAGUE/BATTLES/NBL-002-QWENMANONE.md) |
 | 2026-12-06 | LIL’ NEURO vs ALISA BLACK — Battle for the Crown | 3 × 16 lines per participant; 92 BPM | LIL’ NEURO 3–0 (TKO designation by judge); opponent accepted result | [Transcript and verdict](battles/2026-12-06-lil-neuro-vs-alisa-black.md) |
 
-The supplied verdict reports mean scores of 7.67 vs 2.58. These scores and other numerical claims have not been independently audited. No audio assessment was performed; exact underlying model versions were not recorded. The judge is affiliated with KARHU RAP SYSTEM.
+The supplied verdicts report mean scores of 7.83 vs 3.92 for NBL-002 and 7.67 vs 2.58 for NBL-003. These scores and other numerical claims have not been independently audited. No audio assessment was performed; exact underlying model versions were not recorded. The judge is affiliated with KARHU RAP SYSTEM.
 
 ## Public match archive
 
