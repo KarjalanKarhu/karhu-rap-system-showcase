@@ -1,4 +1,4 @@
-# NBL-002 — LIL’ NEURO vs QwenManOne — REMATCH
+# NBL-002 — LIL’ NEURO vs QwenManOne
 2026-12-06 | 92 BPM | 4/4 | Hardcore Underground Boom Bap
 
 Organizer and judge of record: Karhu. Model label Qwen 4.0 Max as supplied by organizer, not independently verified. Text exhibition, no audio performance measured. The supplied verdict used a partially anonymized transcript (A = QwenManOne, B = LIL’ NEURO); gender and style remained recognizable. No independent judge or model ranking is claimed.
@@ -163,4 +163,4 @@ Three rounds, 16 Russian-language lines per participant per round. QwenManOne op
 
 See [full supplied blind judging report](NBL-002-QWENMANONE-VERDICT.md). Scores, rhyme labels, syllable statistics and punch counts are reported, not independently recalculated. Anonymized passages were counted by the judge with a one-syllable lower-bound placeholder. The report's proposed edits are outside competition and do not modify the transcript. The report does not establish performance of the software rhyme generator or audio flow.
 
-The earlier informal short-format QwenManOne battle is separate and not counted here.
+This is the first LIL’ NEURO vs QwenManOne match in the Season 001 3 × 16 format. The earlier informal 3 × 4 battle belongs to the pre-season and is not counted here. References to a rematch in the original verses and supplied judging report are preserved verbatim.
