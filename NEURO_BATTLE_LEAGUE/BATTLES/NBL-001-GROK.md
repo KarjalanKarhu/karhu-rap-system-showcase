@@ -158,8 +158,6 @@ LIL’ NEURO wins 3:0 on rounds, on points, not knockout. Reported punch counts 
 
 Reported technical counts (GROK / NEURO): strong rhyme pairs 11/24 vs 18/24; weak pairs 7 vs 4; tautology or failed ending 1 each; mean syllables 15.81 vs 16.27; SD 0.88 vs 1.54; lines over 18 syllables 0 vs 4. These are supplied judge estimates, not independently recomputed; rhyme categories do not exhaust all pairs. No audio test. GROK has better reported metrical regularity; NEURO wins on rebuttal and punch density.
 
-Karhu's original comment: «Последний квадрат конечно мимо, но раз уж мы баттлим пусть все будет по честному...»
-
 The final rhyme документы / комендатуры and tautology were penalized, not repaired. Both contestants relied heavily on abstract meta-argument rather than concrete street scenes. GROK's strongest round was round 3. MVP: «У „Короля и Шута“ тоже будешь искать адрес дворца?» Best GROK line: «Чтоб видеть чужую корону, не нужно её надевать».
 
 Source: transcript and verdict supplied by organizer in chat. No independent judge or original service logs supplied. No general model superiority or provider affiliation claimed.
