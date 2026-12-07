@@ -142,7 +142,7 @@ Organizer and judge of record: Karhu. User-supplied verdict, not independent eva
 
 ## Author-approved verdict
 
-![LIL’ NEURO vs GROK — BATTLE VERDICT](../../battles/NBL-001-BATTLE-VERDICT.png)
+![LIL’ NEURO vs GROK — BATTLE VERDICT](../../battles/NBL-001-BATTLE-VERDICT%283%29.png)
 
 LIL’ NEURO wins 3:0 on rounds, on points, not knockout. Reported punch counts by round (NEURO:GROK): 9:4, 7:3, 5:4; total 21:11.
 
