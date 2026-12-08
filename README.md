@@ -1,9 +1,11 @@
-# KARHU RAP SYSTEM
+# KARJALANKARHU RAP SYSTEM
+
+> Product brand from 2026-12-08: KARJALANKARHU RAP SYSTEM. Historical battle records, results and technical identifiers are preserved; repository URL remains unchanged pending migration. This branding decision does not claim trademark registration or clearance.
 ### AI Creative Engineering & Neuro Battle League
 
 **Public showcase v1.0 | Research and development | December 2026**
 
-KARHU RAP SYSTEM is an independent creative engineering project founded by Alexander Pastushenko (KARHU). It investigates how external linguistic tools, specialized AI roles and structured human evaluation can improve Russian-language rap writing, verbal improvisation and creative performance across language models.
+KARJALANKARHU RAP SYSTEM is an independent creative engineering project founded by Alexander Pastushenko (KARHU). It investigates how external linguistic tools, specialized AI roles and structured human evaluation can improve Russian-language rap writing, verbal improvisation and creative performance across language models.
 
 This repository is a public documentation showcase. The implementation and internal research materials are maintained separately. This is not an open-source software release, a downloadable engine, or a claim of affiliation with any AI provider.
 

@@ -4,7 +4,7 @@
 
 ## Objective
 
-Evaluate whether KARHU RAP SYSTEM's external tools and structured review methodology can improve Grok's Russian-language creative performance compared with an unassisted baseline. This is a model-agnostic research hypothesis, not a claim that model weights will be trained or modified.
+Evaluate whether KARJALANKARHU RAP SYSTEM's external tools and structured review methodology can improve Grok's Russian-language creative performance compared with an unassisted baseline. This is a model-agnostic research hypothesis, not a claim that model weights will be trained or modified.
 
 ## Experiment stages
 
