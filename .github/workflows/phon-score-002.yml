@@ -1,0 +1,20 @@
+name: PHON-002 Scoring
+on:
+  push:
+    branches: ['lab/free-llm-001']
+    paths: ['.github/workflows/phon-score-002.yml']
+permissions: {}
+jobs:
+  scoring:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Run pinned scoring fixture
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          git init -q scoring-source
+          git -C scoring-source fetch --depth=1 https://github.com/KarjalanKarhu/karhu-rap-system-showcase.git eab8c1ca34dc47630c4a0ed88c3eb75ec3ba0e12
+          git -C scoring-source show FETCH_HEAD:labs/free-llm/phon-002-score.test.mjs > phon-002-score.test.mjs
+          node --test phon-002-score.test.mjs
