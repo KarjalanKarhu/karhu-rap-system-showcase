@@ -1,0 +1,70 @@
+name: Free LLM Lab 001
+on:
+  push:
+    branches: ['lab/free-llm-001']
+    paths: ['.github/workflows/free-llm-lab-001.yml']
+permissions: {}
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - name: Static audit of public source only
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          mkdir free-llm-lab
+          cd free-llm-lab
+          export HOME="$PWD/home"
+          mkdir "$HOME"
+          unset GITHUB_TOKEN GH_TOKEN OPENAI_API_KEY ANTHROPIC_API_KEY NVIDIA_INFERENCE_KEY
+          scanner_sha=87229b3e73177bf1970d27915b3716ecb3d78eb9
+          target_sha="$(git ls-remote https://github.com/nejib1/Free-LLM.git HEAD | cut -f1)"
+          [[ "$target_sha" =~ ^[0-9a-f]{40}$ ]]
+          echo "SkillSpector commit: $scanner_sha"
+          echo "Free-LLM commit: $target_sha"
+          git init -q upstream
+          git -C upstream fetch --depth=1 https://github.com/nejib1/Free-LLM.git "$target_sha"
+          mkdir source
+          git -C upstream archive FETCH_HEAD | tar -xf - -C source
+          # Never execute candidate code or lifecycle scripts.
+          python3 -m venv scanner-venv
+          scanner-venv/bin/python -m pip install "git+https://github.com/NVIDIA/SkillSpector.git@$scanner_sha"
+          scanner-venv/bin/skillspector --version
+          python3 - <<'PY'
+          import json, pathlib
+          for p in sorted(pathlib.Path("source").rglob("package.json")):
+              d=json.loads(p.read_text())
+              print(json.dumps({"manifest":str(p),"version":d.get("version"),"dependencies":{k:d.get(k,{}) for k in ("dependencies","devDependencies","optionalDependencies","peerDependencies","bundledDependencies","bundleDependencies")},"scripts":list(d.get("scripts",{}))},ensure_ascii=True))
+          PY
+          # Audit every npm lockfile, without installing packages.
+          dependency_failure=0
+          while IFS= read -r -d '' lock; do
+            echo "Auditing lockfile: $lock"
+            (cd "$(dirname "$lock")" && npm audit --ignore-scripts --audit-level=high --json) || dependency_failure=1
+          done < <(find source -name package-lock.json -print0)
+          echo "npm audit failure: $dependency_failure"
+          rc=0
+          scanner-venv/bin/skillspector scan source --no-llm --format json --fail-on-incomplete --output scan.json || rc=$?
+          echo "Scanner exit: $rc"
+          test -s scan.json
+          scanner-venv/bin/python - <<'PY'
+          import json
+          r=json.load(open("scan.json"))
+          a=r.get("analysis_completeness",{})
+          print("SCAN_SUMMARY "+json.dumps({"execution_successful":r.get("execution_successful"),"llm_requested":r.get("metadata",{}).get("llm_requested"),"complete":a.get("is_complete"),"findings_before_filtering":a.get("findings_before_filtering"),"findings_after_filtering":a.get("findings_after_filtering"),"limitations":a.get("limitations"),"risk_assessment":r.get("risk_assessment"),"report_keys":list(r)},ensure_ascii=True))
+          for k in ("findings","issues","vulnerabilities"):
+              v=r.get(k)
+              if isinstance(v,list):
+                  print("FINDINGS "+json.dumps({"key":k,"count":len(v),"first_item_keys":list(v[0]) if v and isinstance(v[0],dict) else []},ensure_ascii=True))
+                  for x in v[:100]:
+                      if isinstance(x,dict):
+                          print("FINDING "+json.dumps({k:x[k] for k in ("id","rule_id","severity","category","title","path","file","file_path","start_line","line","analyzer_id") if k in x},ensure_ascii=True))
+          assert r.get("execution_successful") is True
+          assert r.get("metadata",{}).get("llm_requested") is False
+          assert a.get("is_complete") is True
+          assert r.get("risk_assessment",{}).get("recommendation") == "SAFE"
+          PY
+          test "$rc" -eq 0
+          test "$dependency_failure" -eq 0
