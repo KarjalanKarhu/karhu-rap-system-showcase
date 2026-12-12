@@ -1,0 +1,20 @@
+name: Free LLM Response Contract 001
+on:
+  push:
+    branches: ['lab/free-llm-001']
+    paths: ['.github/workflows/free-llm-contract-001.yml']
+permissions: {}
+jobs:
+  synthetic-contract:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Run pinned synthetic fixture only
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          git init -q contract-source
+          git -C contract-source fetch --depth=1 https://github.com/KarjalanKarhu/karhu-rap-system-showcase.git bba26e541d6c216ffc60773129402806cc8ae948
+          git -C contract-source show FETCH_HEAD:labs/free-llm/response-contract.test.mjs > response-contract.test.mjs
+          node --test response-contract.test.mjs
