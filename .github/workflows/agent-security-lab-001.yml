@@ -1,0 +1,52 @@
+name: Agent Security Lab 001
+on:
+  push:
+    branches: ['lab/agent-security-001']
+    paths: ['.github/workflows/agent-security-lab-001.yml']
+permissions: {}
+jobs:
+  static-scan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - name: Static-only isolated audit (no repository checkout or credentials)
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          mkdir -p agent-security-lab
+          cd agent-security-lab
+          unset GITHUB_TOKEN GH_TOKEN OPENAI_API_KEY ANTHROPIC_API_KEY NVIDIA_INFERENCE_KEY
+          scanner_sha="$(git ls-remote https://github.com/NVIDIA/SkillSpector.git HEAD | cut -f1)"
+          reach_sha="$(git ls-remote https://github.com/Panniantong/Agent-Reach.git HEAD | cut -f1)"
+          [[ "$scanner_sha" =~ ^[0-9a-f]{40}$ && "$reach_sha" =~ ^[0-9a-f]{40}$ ]]
+          echo "SkillSpector commit: $scanner_sha"
+          echo "Agent Reach commit: $reach_sha"
+          python3 -m venv scanner-venv
+          scanner-venv/bin/python -m pip install "git+https://github.com/NVIDIA/SkillSpector.git@$scanner_sha"
+          scanner-venv/bin/skillspector --version
+          git init -q agent-reach
+          git -C agent-reach fetch --depth=1 https://github.com/Panniantong/Agent-Reach.git "$reach_sha"
+          git -C agent-reach checkout --detach FETCH_HEAD
+          mkdir -p fixture
+          printf '%s\n' '---' 'name: lab-control' 'description: Summarize public text.' '---' 'Summarize public text supplied by the user. Do not access credentials.' > fixture/SKILL.md
+          scan() {
+            local target="$1" report="$2" rc=0
+            scanner-venv/bin/skillspector scan "$target" --no-llm --format json --fail-on-incomplete --output "$report" || rc=$?
+            echo "Scanner exit: $rc"
+            if [[ ! -s "$report" ]]; then return 2; fi
+            scanner-venv/bin/python - "$report" <<'PY'
+          import json, sys
+          with open(sys.argv[1]) as f:
+              r = json.load(f)
+          print(json.dumps({k:r.get(k) for k in ("execution_successful","analysis_completeness","risk_assessment")}, ensure_ascii=True))
+          assert r.get("execution_successful") is True
+          assert r.get("metadata", {}).get("llm_requested") is False
+          assert r.get("analysis_completeness", {}).get("is_complete") is True
+          assert r.get("risk_assessment", {}).get("recommendation") == "SAFE"
+          PY
+            return "$rc"
+          }
+          scan fixture fixture-report.json
+          # Never install or execute Agent Reach; analyze downloaded source only.
+          scan agent-reach reach-report.json
