@@ -1,0 +1,20 @@
+name: Groq Probe Fixtures
+on:
+  push:
+    branches: ['lab/free-llm-001']
+    paths: ['.github/workflows/groq-probe-fixtures.yml']
+permissions: {}
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Test pinned probe in offline mode
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          git init -q probe-source
+          git -C probe-source fetch --depth=1 https://github.com/KarjalanKarhu/karhu-rap-system-showcase.git 667bc41b1fe358ced34a3af6b6b19de3a333f716
+          git -C probe-source show FETCH_HEAD:labs/free-llm/groq_probe.py > groq_probe.py
+          python3 groq_probe.py
