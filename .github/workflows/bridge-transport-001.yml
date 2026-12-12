@@ -1,0 +1,20 @@
+name: Bridge Transport 001
+on:
+  push:
+    branches: ['lab/free-llm-001']
+    paths: ['.github/workflows/bridge-transport-001.yml']
+permissions: {}
+jobs:
+  loopback:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Run pinned loopback test
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          git init -q contract-source
+          git -C contract-source fetch --depth=1 https://github.com/KarjalanKarhu/karhu-rap-system-showcase.git ebd7bb72cf4882ab6ab9d905c52bf23dec55185a
+          git -C contract-source show FETCH_HEAD:labs/free-llm/transport.test.mjs > transport.test.mjs
+          node --test transport.test.mjs
