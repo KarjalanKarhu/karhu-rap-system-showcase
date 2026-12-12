@@ -1,0 +1,20 @@
+name: Training Evaluation Contract 001
+on:
+  push:
+    branches: ['lab/free-llm-001']
+    paths: ['.github/workflows/training-contract-001.yml']
+permissions: {}
+jobs:
+  synthetic-training:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Run pinned synthetic fixture only
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          git init -q contract-source
+          git -C contract-source fetch --depth=1 https://github.com/KarjalanKarhu/karhu-rap-system-showcase.git 447415164ac9addedadb20bf9a69b33e50b38d35
+          git -C contract-source show FETCH_HEAD:labs/free-llm/training-evaluation.test.mjs > training-evaluation.test.mjs
+          node --test training-evaluation.test.mjs
